@@ -1,95 +1,123 @@
 # ApnaJobHai – Landing Page
 
-A responsive job portal landing page built using **Laravel, PHP, Blade, HTML, CSS and JavaScript**.
-
 ## About the Project
 
-ApnaJobHai is a job portal landing page designed to present job-related services and provide visitors with an easy way to explore the platform.
+ApnaJobHai is a job portal landing page developed using Laravel, PHP, MySQL, HTML, CSS and JavaScript.
 
-The project includes interactive forms and backend functionality for handling user enquiries, chatbot conversations and newsletter subscriptions.
+This project focuses on creating a user-friendly landing page with different sections and interactive features to help visitors explore job-related resources, resume templates, blogs and career information.
 
-## Features
+It also includes features such as a chatbot, enquiry form, email integration and newsletter subscription with database storage.
 
-- **Responsive Landing Page:** User-friendly layout for different screen sizes.
-- **Career Enquiry Form:** Visitors can submit their details and enquiries.
-- **Database Integration:** Submitted career enquiries are stored in the database.
-- **Email Integration:** Enquiry details are also sent to the configured email address.
-- **Chatbot Integration:** Chatbot functionality for visitor interaction.
-- **Chatbot Data Storage:** Chatbot conversations and messages are handled through backend functionality.
-- **Newsletter Subscription:** Visitors can subscribe through the subscription form.
-- **Blog Section:** Blog listing and individual blog detail pages.
+## Features Implemented
 
-## Tech Stack
+- **Landing Page:** Created a homepage with multiple sections to introduce the platform and its services.
+- **Navigation Bar:** Added navigation items with dropdown menus for different website sections although they are  not working as of now.
+- **Image Carousel:** Added an automatic image carousel to display multiple images.
+- **Hover Effects:** Implemented hover effects on cards and other website elements.
+- **Icons:** Used Flaticons throughout the landing page to improve the user interface.
+- **Resume Templates:** Added resume templates with real Canva links, organised according to different categories.
+- **Chatbot:** Created a chatbot that interacts with visitors and collects information such as name, phone number, email, interests and preferred job role.
+- **Chatbot Database Storage:** Chat conversations and submitted visitor details are stored in the database.
+- **Email Integration:** Created a dedicated email address for receiving website enquiries and messages.
+- **Enquiry Form:** Added an enquiry form where submitted information is stored in the database and sent through email.
+- **Blogs Section:** Created a separate blogs page containing five blog cards. Each card opens a detailed blog for visitors to read.
+- **Subscribe Now:** Added a newsletter subscription section that stores subscriber information in the database and sends the details through email.
+- **Career Quick Reads:** Added a section for quick career-related reading links.
+- **Sticky Bar:** Used CSS sticky positioning to keep selected website elements visible while scrolling.
 
-- **Backend:** PHP, Laravel
-- **Frontend:** HTML, CSS, JavaScript, Blade
-- **Database:** SQLite / Laravel-supported database configuration
-- **Email:** Laravel Mail
-- **Package Management:** Composer, npm
+## Technologies Used
 
-## Project Structure
+- Laravel
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Bootstrap 
 
-- `app/Http/Controllers/` – Application controllers
-- `app/Models/` – Application models
-- `resources/views/` – Blade templates
-- `public/css/` – Stylesheets
-- `public/images/` – Website images and assets
-- `routes/` – Application routes
-- `config/` – Laravel configuration
 
-## Local Setup
+## Screenshots
 
-1. Clone the repository:
+### Homepage
 
-   ```bash
-   git clone https://github.com/12srishti34/ApnaJobHai-Landing-Page.git
-   ```
+![Homepage](Screenshots/homepage.png)
 
-2. Navigate to the project folder:
+![Homepage Section 1](Screenshots/homepage1.png)
 
-   ```bash
-   cd ApnaJobHai-Landing-Page
-   ```
+![Homepage Section 2](Screenshots/homepage2.png)
 
-3. Install PHP dependencies:
+![Homepage Section 3](Screenshots/homepage3.png)
 
-   ```bash
-   composer install
-   ```
+![Homepage Section 4](Screenshots/homepage4.png)
 
-4. Create your environment file:
+![Homepage Section 5](Screenshots/homepage5.png)
 
-   ```bash
-   cp .env.example .env
-   ```
+### Chatbot
 
-5. Generate the application key:
+![Chatbot](Screenshots/chatbot.png)
 
-   ```bash
-   php artisan key:generate
-   ```
+![Chatbot Conversation](Screenshots/chatbotconvo.png)
 
-6. Configure your database and email settings in `.env`.
+### Enquiry Form and Email Integration
 
-7. Run database migrations after configuring the required database:
+![Career Enquiry and Email](Screenshots/careerinquiryandemail.png)
 
-   ```bash
-   php artisan migrate
-   ```
+![Emails](Screenshots/emails.png)
 
-8. Start the Laravel development server:
+![Email Saved in Database](Screenshots/emailsavedindb.png)
 
-   ```bash
-   php artisan serve
-   ```
+![Enquiry Saved in Database](Screenshots/inquirysavedindb.png)
 
-## Important Notes
+### Resume Templates
 
-- Database files and credentials are not included in this repository.
-- Email functionality requires valid SMTP or mail service configuration.
-- Database-backed features require the appropriate tables and database configuration.
-- This repository contains the landing page project, not the complete ApnaJobHai website.
+![Resume Templates and Links](Screenshots/resumetemplateslink.png)
 
-## Author
+### Blogs and Quick Reads
+
+![Blogs Page](Screenshots/blogspage.png)
+
+![Blog Description](Screenshots/blogdescription.png)
+
+![Subscribers Form and Quick Reads](Screenshots/subscribersformandquickread.png)
+
+## Database Integration
+
+The project uses MySQL to store information submitted through different features, including:
+
+- Website enquiries
+- Chatbot conversations and visitor details
+- Newsletter subscription details
+- Email-related enquiry information
+
+## Project Scope
+
+This is a landing page development project with selected interactive and database-connected features.
+
+Some navigation links, cards and other sections are still under development and may not have complete functionality. The project is not a fully developed job portal.
+
+The main focus was to practise Laravel, PHP, database operations, form handling, email integration, chatbot functionality and frontend development.
+
+## Running the Project Locally
+
+1. Install XAMPP and start Apache and MySQL.
+2. Place the project folder inside the `htdocs` directory.
+3. Install the required Composer dependencies.
+4. Configure the database and mail settings in the `.env` file.
+5. Create the required MySQL database and import the database tables.
+6. Run the Laravel application using:
+
+```bash
+php artisan serve
+```
+
+7. Open the local development URL in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Developed By
 
 **Srishti Chadha**
+
+GitHub: [12srishti34](https://github.com/12srishti34)
